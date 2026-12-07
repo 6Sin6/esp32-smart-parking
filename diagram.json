@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "author": "ESP32 Smart Parking demo",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "us",
+      "top": -102,
+      "left": -120,
+      "attrs": {
+        "distance": "100"
+      }
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr",
+      "top": -106,
+      "left": 135,
+      "attrs": {
+        "lux": "500"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "sw",
+      "top": 60,
+      "left": 160,
+      "attrs": {
+        "color": "blue",
+        "bounce": "1"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "pz",
+      "top": 144,
+      "left": 147,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_green",
+      "top": 85,
+      "left": -200,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_green",
+      "top": 145,
+      "left": -200,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_yellow",
+      "top": 85,
+      "left": -157,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_yellow",
+      "top": 145,
+      "left": -157,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_red",
+      "top": 85,
+      "left": -114,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_red",
+      "top": 145,
+      "left": -114,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_white",
+      "top": 85,
+      "left": -71,
+      "attrs": {
+        "color": "white"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_white",
+      "top": 145,
+      "left": -71,
+      "attrs": {
+        "value": "330"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:VIN",
+      "us:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "us:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:23",
+      "us:TRIG",
+      "green",
+      []
+    ],
+    [
+      "esp:13",
+      "us:ECHO",
+      "orange",
+      []
+    ],
+    [
+      "esp:3V3",
+      "ldr:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.2",
+      "ldr:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:34",
+      "ldr:AO",
+      "blue",
+      []
+    ],
+    [
+      "esp:27",
+      "sw:1.l",
+      "blue",
+      []
+    ],
+    [
+      "esp:GND.2",
+      "sw:2.l",
+      "black",
+      []
+    ],
+    [
+      "esp:14",
+      "pz:2",
+      "purple",
+      []
+    ],
+    [
+      "esp:GND.2",
+      "pz:1",
+      "black",
+      []
+    ],
+    [
+      "esp:25",
+      "r_green:1",
+      "green",
+      []
+    ],
+    [
+      "r_green:2",
+      "led_green:A",
+      "green",
+      []
+    ],
+    [
+      "led_green:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:26",
+      "r_yellow:1",
+      "yellow",
+      []
+    ],
+    [
+      "r_yellow:2",
+      "led_yellow:A",
+      "yellow",
+      []
+    ],
+    [
+      "led_yellow:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:33",
+      "r_red:1",
+      "red",
+      []
+    ],
+    [
+      "r_red:2",
+      "led_red:A",
+      "red",
+      []
+    ],
+    [
+      "led_red:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:32",
+      "r_white:1",
+      "gray",
+      []
+    ],
+    [
+      "r_white:2",
+      "led_white:A",
+      "gray",
+      []
+    ],
+    [
+      "led_white:C",
+      "esp:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "always",
+    "newline": "lf"
+  }
+}
