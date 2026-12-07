@@ -128,7 +128,7 @@ in simulation**; follow the divider diagram for real hardware.
    again before reconnecting.
 
 ```sh
-./tests/run.sh
+bash tests/run.sh
 ```
 
 The ESP32 build and native tests passed. Native tests drive the actual
