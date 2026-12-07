@@ -4,7 +4,7 @@ An offline, bench-top parking-assist prototype. An HC-SR04 measures distance,
 an ESP32 decides which zone to show, and LEDs and a passive buzzer give feedback.
 A light sensor adds a separate nighttime indicator.
 
-[Русская инструкция](README.ru.md) · [Wiring](#2-wire-the-hardware) · [Build and flash](#3-build-and-flash) · [Test results](TEST-RESULTS.ru.md)
+[Wiring](#2-wire-the-hardware) · [Build and flash](#3-build-and-flash) · [Test results](TEST-RESULTS.md)
 
 > This is a new portfolio implementation of an academic project concept. It is not a copy of the submitted coursework or a safety device. Do not connect it to a vehicle's electrical system or rely on it for maneuvering.
 
