@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="300" viewBox="0 0 770 300" role="img" aria-labelledby="title desc">
+  <title id="title">HC-SR04 Echo level divider for ESP32</title>
+  <desc id="desc">Echo passes through a 1.5 kiloohm resistor to GPIO13. A 2.2 kiloohm resistor runs from GPIO13 to common ground.</desc>
+  <rect x="1" y="1" width="768" height="298" rx="17" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <g fill="#0F172A" font-family="Arial,sans-serif">
+    <text x="42" y="49" font-size="24" font-weight="700">HC-SR04 ECHO → ESP32 GPIO13</text>
+    <text x="42" y="77" font-size="15" fill="#475569">Physical circuit • 5 V input gives approximately 3.0 V at GPIO13</text>
+    <rect x="42" y="111" width="156" height="48" rx="8" fill="#FFFFFF" stroke="#64748B"/>
+    <text x="120" y="141" font-size="16" text-anchor="middle">HC-SR04 ECHO</text>
+    <rect x="565" y="111" width="160" height="48" rx="8" fill="#FFFFFF" stroke="#64748B"/>
+    <text x="645" y="141" font-size="16" text-anchor="middle">ESP32 GPIO13</text>
+    <text x="292" y="111" font-size="15" text-anchor="middle">1.5 kΩ</text>
+    <text x="429" y="205" font-size="15">2.2 kΩ</text>
+    <text x="400" y="277" font-size="14" text-anchor="middle">Common GND</text>
+  </g>
+  <g fill="none" stroke="#0F766E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M198 135H254L260 126l12 18 12-18 12 18 12-18 12 18 8-9H565"/>
+    <path d="M400 135V163l-9 6 18 12-18 12 18 12-18 12 9 7v22M384 246h32m-27 7h22m-17 7h12"/>
+  </g>
+  <circle cx="400" cy="135" r="5" fill="#0F766E"/>
+</svg>
